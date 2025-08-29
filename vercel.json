@@ -1,6 +1,5 @@
 {
-  "rewrites": [{ "source": "/bfhl", "destination": "/api/bfhl" }],
-  "functions": {
-    "api/bfhl.js": { "runtime": "nodejs20.x" }
-  }
+  "rewrites": [
+    { "source": "/bfhl", "destination": "/api/bfhl" }
+  ]
 }
